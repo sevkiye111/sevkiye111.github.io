@@ -1,0 +1,60 @@
+/* Genel tema */
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(120deg, #0f172a, #111827); /* siyah-lacivert */
+  color: #e5e7eb;
+  margin: 40px;
+}
+
+/* Kart tasarımı */
+.card {
+  max-width: 800px;
+  margin: auto;
+  background: #1e3a8a; /* lacivert kart */
+  color: #f9fafb;
+  padding: 24px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+}
+
+/* Seçenekler */
+.options label {
+  display: block;
+  margin: 8px 0;
+}
+
+/* Tablo */
+table {
+  border-collapse: collapse;
+  width: 100%;
+  margin-top: 20px;
+}
+th, td {
+  border: 1px solid #374151;
+  padding: 8px;
+  text-align: center;
+}
+
+/* Input ve butonlar */
+input, button {
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+}
+input {
+  width: 60%;
+}
+button {
+  background: #0f172a;
+  color: #e5e7eb;
+  cursor: pointer;
+}
+button:hover {
+  background: #374151;
+}
+
+/* Senaryo metni */
+#qText {
+  white-space: pre-wrap;
+  line-height: 1.5;
+}

@@ -1,0 +1,60 @@
+﻿<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <title>Hukuk Avı Oyunu</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(120deg, #0f172a, #111827);
+      color: #e5e7eb;
+      margin: 40px;
+    }
+    .card {
+      max-width: 800px;
+      margin: auto;
+      background: #1e3a8a;
+      color: #f9fafb;
+      padding: 24px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+    }
+    .options label { display: block; margin: 8px 0; }
+    table { border-collapse: collapse; width: 100%; margin-top: 20px; }
+    th, td { border: 1px solid #374151; padding: 8px; text-align: center; }
+    input, button { padding: 10px; border-radius: 8px; border: none; }
+    input { width: 60%; }
+    button { background: #0f172a; color: #e5e7eb; cursor: pointer; }
+    button:hover { background: #374151; }
+    #qText { white-space: pre-wrap; line-height: 1.5; }
+  </style>
+</head>
+<body>
+  <div class="card" id="intro">
+    <h1>Hukuk Avı</h1>
+    <p>Grup adınızı yazın ve oyuna başlayın.</p>
+    <input id="groupName" placeholder="Grup adı">
+    <button onclick="startGame()">Başla</button>
+  </div>
+
+  <div class="card" id="quiz" style="display:none;">
+    <h2 id="qTitle"></h2>
+    <img id="qImage" alt="Soru resmi" style="max-width:100%; display:none; margin-bottom:12px;">
+    <p id="qText"></p>
+    <form id="quizForm"></form>
+    <button type="button" onclick="submitAnswer()">Gönder</button>
+  </div>
+
+  <div class="card" id="scoreboard" style="display:none;">
+    <h2>Sonuçlar</h2>
+    <table id="resultsTable">
+      <thead>
+        <tr><th>Grup</th><th>Soru</th><th>Durum</th><th>Puan</th></tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
